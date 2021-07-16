@@ -24,17 +24,17 @@ For example, attempting to fly would teleport the player back to the ground.
 
 Or, if the player is trying to eat too fast, Arc will cancel that action and the player won't be able to eat.
 
-###### Cancel level
+##### Cancel level
 
 The level at which to start cancelling. Setting this value to `10` for example would let the player violate the check 10 times before cancelling.
 
-###### Notify
+##### Notify
 
 This allows you to toggle notifications/violations for the check.
 
 This could be useful for checks that are spamming but aren't a concern or to silent a bug until its fixed.
 
-###### Notify level
+##### Notify level
 
 **This value must be an even number**
 
@@ -44,18 +44,18 @@ This is true for every other value as-well, `4` would send messages every `(4) (
 
 This is useful to silent some of the output of a check to only have it notify every once and awhile or for very high levels.
 
-###### Ban
+##### Ban
 
 If the player should be banned for this check.
 
-###### Ban level
+##### Ban level
 
 The level at which to ban the player. If their violation level is greater than or equal to the value, the player will be banned.
 
-###### Kick
+##### Kick
 
 If the player should be kicked for this check.
 
-###### Kick level
+##### Kick level
 
 The level at which to kick the player. If their violation level is greater than or equal to the value, the player will be kicked.
