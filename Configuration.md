@@ -29,4 +29,148 @@ Here is an overview of the main configuration.
 
 ---
 
-test
+`global-kick-delay` - The time in seconds to wait before kicking a player.
+
+###### Default
+
+`global-kick-delay: 0`
+
+---
+
+`global-violations-kick-message` - The message to send to players that have violations on.
+
+###### Default
+
+`global-violations-kick-message: "%prefix% &9%player%&f will be kicked for &c%check%&f in &c%time%&f seconds."`
+
+###### Valid placeholders
+
+- %prefix%
+- %player%
+- %check%
+- %time%
+
+---
+
+`global-ban-message` - The message players will see when they get banned.
+
+##### Default
+
+`global-ban-message: "&cYou have been banned for %check%"`
+
+##### Valid placeholders
+
+- %check%
+
+---
+
+`global-ban-delay` - The time in seconds to wait before banning a player.
+
+###### Default
+
+`global-ban-delay: 0` 
+
+---
+
+`global-ban-length-type` - Whether to ban the player for days, years or permanently. 
+
+###### Default
+
+`global-ban-length-type: DAYS
+
+###### Allowed values
+
+- DAYS
+- YEARS
+- PERM
+
+--- 
+
+`global-ban-length` - How long to ban the player for
+
+This value will be ignored if you picked `PERM`
+
+###### Default
+
+`global-ban-length: 30`
+
+---
+
+`global-broadcast-ban` - If player bans should be broadcasted to the server.
+
+###### Default
+
+`global-broadcast-ban: false`
+
+---
+
+`global-broadcast-ban-message` - The message to broadcast to the server when a player is banned.
+
+###### Default
+
+`global-broadcast-ban-message: "%prefix% &c%player% was banned for %check% for %time% %type%"`
+
+###### Valid placeholders
+
+- %prefix%
+- %player%
+- %check%
+- %time%
+- %type%
+
+---
+
+`global-violations-ban-message` - The message to send to players that have violations on
+
+###### Default
+
+`global-violations-ban-message: "%prefix% &9%player%&f will be banned for &c%check%&f in &c%time%&f seconds."`
+
+###### Valid placeholders
+
+- %prefix%
+- %player%
+- %check%
+- %time%
+- %type%
+
+---
+
+`violation-notify-message` - The message to send when a violation occurs
+
+###### Default
+
+`violation-notify-message: "%prefix% &9%player%&f has violated check &c%check%&8(&c%level%&8)&7"`
+
+###### Valid placeholders
+
+- %prefix%
+- %player%
+- %check%
+- %level%
+
+---
+
+`arc-command-no-permission-message` - The message to send when a player doesn't have permission for the command.
+
+This is meant to hide Arc somewhat.
+
+###### Default
+
+`arc-command-no-permission-message: "Unknown command. Type /help for help."`
+
+---
+
+`arc-prefix` - The chat prefix.
+
+###### Default
+
+`arc-prefix: "&8[&cArc&8]"`
+
+---
+
+`violation-data-timeout` - How many minutes after a player logs out should their violation data be removed.
+
+###### Default
+
+`violation-data-timeout: 30` 
