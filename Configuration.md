@@ -15,7 +15,7 @@ For example `%player% was banned for %check%` would look like this `Player1 was 
 
 Here is an overview of the main configuration.
 
-##### 
+---
 
 `global-kick-message` - The message players will see when they get kicked for cheating.
 
@@ -27,6 +27,6 @@ Here is an overview of the main configuration.
 
 `%check%`
 
-##### 
+---
 
 test
