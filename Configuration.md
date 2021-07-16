@@ -13,6 +13,8 @@ For example `%player% was banned for %check%` would look like this `Player1 was 
 - `%time%` -> When the player will be kicked/banned
 - `%type%`-> The ban length name, either DAYS, YEARS or PERMANENTLY
 
+# Main configuration
+
 Here is an overview of the main configuration.
 
 ---
